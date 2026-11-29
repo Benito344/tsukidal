@@ -1,0 +1,11 @@
+Tsuki & Dal — calculateur de rachat d’occasion (version de test)
+
+À placer dans le dépôt Benito344/tsukidal, par exemple sous /rachat/
+(URL attendue : https://benito344.github.io/tsukidal/rachat/).
+
+Ne rien commiter ni pousser sans l’accord explicite de Ben.
+Renseigner EMAIL_BOUTIQUE dans index.html quand l’adresse boutique existera.
+Ne pas inventer d’e-mail. Aucun rachat réel avant création de la micro-entreprise,
+déclaration en préfecture et ouverture du registre des objets mobiliers.
+
+Modes : ?mode=boutique  ou  ?mode=vendeur

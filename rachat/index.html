@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#19233B">
+<meta name="robots" content="noindex,nofollow">
+<title>Rachat d’occasion — Tsuki &amp; Dal</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23C2412D'/%3E%3Ctext x='50' y='68' text-anchor='middle' font-size='52' fill='%23F6EFE2'%3E月%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:FrD;src:url("fonts/Fraunces-SB-Display.ttf");font-weight:600;font-display:swap}
+@font-face{font-family:FrT;src:url("fonts/Fraunces-SB-Text.ttf");font-weight:600;font-display:swap}
+@font-face{font-family:FrI;src:url("fonts/Fraunces-Italic-Text.ttf");font-style:italic;font-weight:500;font-display:swap}
+@font-face{font-family:FrA;src:url("fonts/Fraunces-Amp.ttf");font-display:swap}
+@font-face{font-family:IS;src:url("fonts/InstrumentSans-Regular.ttf");font-weight:400;font-display:swap}
+@font-face{font-family:IS;src:url("fonts/InstrumentSans-Medium.ttf");font-weight:500;font-display:swap}
+@font-face{font-family:IS;src:url("fonts/InstrumentSans-SemiBold.ttf");font-weight:600;font-display:swap}
+@font-face{font-family:IS;src:url("fonts/InstrumentSans-Bold.ttf");font-weight:700;font-display:swap}
+
+:root{
+  --indigo:#1F2B47; --indigo-d:#19233B; --wave:#34476F;
+  --paper:#F2EADB; --cream:#F6EFE2; --ink:#1B2033; --muted:#535A70;
+  --moon:#E4B24E; --shu:#C2412D;
+  --ok:#2F6F4E; --warn-bg:#F4E3C0;
+  --radius:18px;
+  --shadow:0 18px 40px rgba(15,20,36,.28);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:IS,system-ui,sans-serif;
+  color:var(--ink);
+  background-color:var(--indigo-d);
+  background-image:
+    radial-gradient(ellipse 70% 45% at 100% -8%, rgba(228,178,78,.20), transparent 58%),
+    radial-gradient(ellipse 45% 30% at 0% 20%, rgba(52,71,111,.55), transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='36' viewBox='0 0 72 36'%3E%3Cg fill='none' stroke='%2334476F' stroke-width='1.05' opacity='.45'%3E%3Cpath d='M-18 36a18 18 0 0 1 36 0a18 18 0 0 1 36 0a18 18 0 0 1 36 0'/%3E%3Cpath d='M-18 36a12 12 0 0 1 36 0a12 12 0 0 1 36 0a12 12 0 0 1 36 0'/%3E%3Cpath d='M-18 36a6 6 0 0 1 36 0a6 6 0 0 1 36 0a6 6 0 0 1 36 0'/%3E%3Cpath d='M0 18a18 18 0 0 1 36 0a18 18 0 0 1 36 0a18 18 0 0 1 36 0'/%3E%3Cpath d='M0 18a12 12 0 0 1 36 0a12 12 0 0 1 36 0a12 12 0 0 1 36 0'/%3E%3Cpath d='M0 18a6 6 0 0 1 36 0a6 6 0 0 1 36 0a6 6 0 0 1 36 0'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment:fixed;
+  min-height:100vh;
+  line-height:1.45;
+  -webkit-text-size-adjust:100%;
+}
+button,input,select,textarea{font:inherit;color:inherit}
+img{max-width:100%;display:block}
+a{color:var(--shu)}
+.wrap{width:min(1120px,calc(100% - 28px));margin:0 auto;padding:16px 0 72px}
+.banner{
+  background:rgba(194,65,45,.14);
+  border:1px solid rgba(228,178,78,.35);
+  color:var(--cream);
+  text-align:center;
+  font-size:12.5px;
+  letter-spacing:.02em;
+  padding:8px 14px;
+  margin:0 0 18px;
+  border-radius:999px;
+}
+.banner strong{color:var(--moon);font-weight:600}
+
+header.hero{display:flex;gap:16px;align-items:center;margin:8px 0 22px;color:var(--cream)}
+.seal{width:64px;height:64px;flex:none;filter:drop-shadow(0 6px 12px rgba(0,0,0,.28))}
+.kick{font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:11px;color:var(--moon)}
+@media(max-width:520px){.kick{letter-spacing:.12em}}
+.wordmark{font-family:FrD,serif;font-size:clamp(34px,7vw,52px);line-height:.95;font-weight:600;letter-spacing:-.02em;margin:4px 0 2px}
+.amp{font-family:FrA,serif;color:var(--moon);font-weight:400;padding:0 .08em}
+.tag{font-family:FrI,serif;font-style:italic;color:var(--cream);opacity:.9;font-size:clamp(15px,2.5vw,18px)}
+.sub{margin:4px 0 0;color:rgba(246,239,226,.75);font-size:14px}
+
+.tabs{display:flex;background:rgba(25,35,59,.55);border:1px solid rgba(242,234,219,.18);padding:4px;border-radius:999px;margin:0 auto 22px;gap:4px;max-width:540px;width:100%}
+.tabs button{
+  flex:1;border:0;background:transparent;color:var(--cream);padding:12px 10px;border-radius:999px;
+  cursor:pointer;font-weight:600;font-size:14.5px;min-height:46px;
+}
+.tabs button[aria-selected="true"]{background:var(--paper);color:var(--ink);box-shadow:var(--shadow)}
+
+.panel{display:none}
+.panel.active{display:block}
+.grid{display:grid;gap:18px}
+@media(min-width:880px){.grid.two{grid-template-columns:1.05fr .95fr;align-items:start}}
+
+.card{
+  background:var(--paper);
+  background-image:linear-gradient(180deg,rgba(246,239,226,.65),rgba(242,234,219,0) 40%);
+  border-radius:var(--radius);
+  padding:20px 18px 22px;
+  box-shadow:var(--shadow);
+  border:1px solid rgba(255,255,255,.35);
+  position:relative;
+}
+.card h2,.result-card h2{
+  font-family:FrT,serif;font-size:22px;margin:0 0 6px;font-weight:600;
+}
+.lead{color:var(--muted);margin:0 0 16px;font-size:14.5px}
+.note,.legal{
+  font-size:13px;color:var(--muted);background:rgba(31,43,71,.06);
+  border-left:3px solid var(--moon);padding:10px 12px;margin:14px 0 0;border-radius:0 10px 10px 0;
+}
+.legal{border-left-color:var(--shu)}
+.tag-valider{
+  display:inline-block;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--shu);border:1px solid rgba(194,65,45,.35);padding:2px 7px;border-radius:999px;vertical-align:middle;margin-left:6px;
+}
+
+.fields{display:grid;gap:12px}
+.field label{display:block;font-weight:600;font-size:13.5px;margin-bottom:6px}
+.hint{display:block;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:3px}
+.field input[type="text"],.field input[type="number"],.field input[type="email"],
+.field input[type="tel"],.field select,.field textarea{
+  width:100%;background:#fff;border:1px solid rgba(27,32,51,.16);border-radius:12px;
+  padding:12px 12px;min-height:48px;font-size:16px;
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:2px solid var(--moon);outline-offset:1px;border-color:var(--moon);
+}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.row2.split-mobile{grid-template-columns:1fr}}
+
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{
+  flex:1 1 46%;min-height:48px;display:flex;align-items:center;justify-content:center;text-align:center;
+  background:#fff;border:1px solid rgba(27,32,51,.16);border-radius:12px;padding:8px 10px;
+  cursor:pointer;font-weight:500;font-size:14px;
+}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--indigo);color:var(--cream);border-color:var(--indigo)}
+.seg.etat label{flex:1 1 40%}
+
+.check{display:flex;align-items:flex-start;gap:10px;font-size:14px;margin-top:4px}
+.check input{width:20px;height:20px;margin-top:1px;accent-color:var(--indigo);flex:none}
+
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.btn{
+  appearance:none;border:0;border-radius:999px;padding:12px 18px;min-height:48px;cursor:pointer;
+  font-weight:600;background:var(--indigo);color:var(--cream);
+}
+.btn:hover{background:var(--indigo-d)}
+.btn.ghost{background:transparent;color:var(--indigo);border:1px solid rgba(31,43,71,.25)}
+.btn.shu{background:var(--shu)}
+.btn.moon{background:var(--moon);color:var(--ink)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+
+.result-card{
+  background:var(--indigo);
+  color:var(--cream);
+  border-radius:var(--radius);
+  padding:22px 18px 20px;
+  box-shadow:var(--shadow);
+  position:relative;overflow:hidden;
+}
+.result-card:before{
+  content:"";position:absolute;right:-30px;top:-40px;width:140px;height:140px;border-radius:50%;
+  background:radial-gradient(circle,rgba(228,178,78,.55),rgba(228,178,78,0) 70%);
+  pointer-events:none;
+}
+.result-card h2{color:var(--cream)}
+.result-card .lead{color:rgba(246,239,226,.75)}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 8px}
+.price-box{background:rgba(246,239,226,.08);border:1px solid rgba(246,239,226,.14);border-radius:14px;padding:12px}
+.price-box .lbl{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--moon);font-weight:600}
+.price-box .val{font-family:FrD,serif;font-size:clamp(26px,5vw,34px);line-height:1.1;margin-top:4px}
+.price-box .val.range{font-size:clamp(20px,4.2vw,26px);display:flex;flex-direction:column;gap:0;align-items:flex-start}
+.price-box .val.range .a{font-family:FrI,serif;font-style:italic;font-size:13px;letter-spacing:0;text-transform:none;color:var(--moon);font-weight:500;margin:1px 0}
+.price-box .subv{font-size:12.5px;opacity:.75;margin-top:4px}
+.kv{list-style:none;margin:12px 0 0;padding:0}
+.kv li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid rgba(246,239,226,.12);font-size:14.5px}
+.kv .k{color:rgba(246,239,226,.75)}
+.kv .v{font-weight:600}
+.warn,.okmsg,.alert{
+  margin:12px 0 0;padding:10px 12px;border-radius:12px;font-size:13.5px;
+}
+.warn{background:rgba(228,178,78,.16);color:var(--cream)}
+.alert{background:rgba(194,65,45,.22);color:var(--cream)}
+.okmsg{background:rgba(47,111,78,.25);color:var(--cream)}
+details.calc{margin-top:12px;font-size:13.5px;color:rgba(246,239,226,.86)}
+details.calc summary{cursor:pointer;font-weight:600;color:var(--moon)}
+.empty{opacity:.8;font-family:FrI,serif;font-style:italic;margin:8px 0 0}
+
+.lot{margin-top:14px}
+.lot-item{
+  display:flex;justify-content:space-between;gap:8px;align-items:flex-start;
+  background:rgba(31,43,71,.05);border-radius:12px;padding:10px 12px;margin:8px 0;
+  font-size:14px;
+}
+.lot-item button{border:0;background:transparent;color:var(--shu);cursor:pointer;font-weight:600;min-height:32px}
+
+.settings{margin-top:10px}
+.settings summary{
+  cursor:pointer;font-weight:600;padding:8px 0;color:var(--indigo);
+}
+.set-grid{display:grid;gap:12px;margin-top:8px}
+.set-grid .tiny{font-size:12.5px;color:var(--muted);margin:0 0 8px}
+.pct-row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}
+.pct-row output{font-weight:600;min-width:4.5em;text-align:right}
+
+.steps{list-style:none;margin:0;padding:0;counter-reset:step}
+.steps li{
+  position:relative;padding:0 0 16px 42px;counter-increment:step;
+}
+.steps li:before{
+  content:counter(step);position:absolute;left:0;top:0;
+  width:28px;height:28px;border-radius:50%;background:var(--indigo);color:var(--cream);
+  font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+.steps li:after{
+  content:"";position:absolute;left:13px;top:28px;bottom:0;width:2px;background:rgba(31,43,71,.15);
+}
+.steps li:last-child{padding-bottom:0}
+.steps li:last-child:after{display:none}
+.steps strong{display:block;margin-bottom:2px}
+.a-definir{
+  display:inline;background:rgba(194,65,45,.12);color:var(--shu);font-weight:700;
+  font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:1px 6px;border-radius:999px;
+}
+
+.recap-box{
+  white-space:pre-wrap;background:#fff;border:1px dashed rgba(31,43,71,.25);
+  border-radius:12px;padding:12px;font-size:13.5px;min-height:80px;display:none;
+}
+.photos{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.photos img{width:72px;height:72px;object-fit:cover;border-radius:8px;border:1px solid rgba(27,32,51,.12)}
+.footer{
+  margin:28px 0 0;color:rgba(246,239,226,.65);font-size:12.5px;text-align:center;
+}
+.footer .word{font-family:FrT,serif;color:var(--cream)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media print{
+  body{background:#fff}
+  .banner,.tabs,.settings,.actions,.footer{display:none!important}
+  .card,.result-card{box-shadow:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="banner" role="status">
+    <strong>Version de test</strong> — la micro-entreprise n’est pas encore créée
+    et la déclaration de revendeur d’objets mobiliers n’a pas encore été déposée en préfecture.
+    Cette page ne permet aucun rachat réel.
+  </div>
+
+  <header class="hero">
+    <svg class="seal" viewBox="0 0 100 100" aria-hidden="true">
+      <polygon points="2,0 50,1.5 98.5,1 100,50 99,98.5 50,100 1.2,99 0,50" fill="#C2412D"/>
+      <rect x="7.5" y="7.5" width="85" height="85" fill="none" stroke="#F6EFE2" stroke-width="2.2" rx="2"/>
+      <text x="50" y="43" text-anchor="middle" fill="#F6EFE2" font-size="30" font-family="serif">月</text>
+      <text x="50" y="82" text-anchor="middle" fill="#F6EFE2" font-size="30" font-family="serif">달</text>
+    </svg>
+    <div>
+      <div class="kick">Boutique en ligne · Lunel-Viel (34)</div>
+      <div class="wordmark">Tsuki <span class="amp">&amp;</span> Dal</div>
+      <div class="tag">Le Japon et la Corée, sous la même lune.</div>
+      <p class="sub">Calculateur de rachat d’occasion — manga, manhwa, figurines, goodies et K-pop</p>
+    </div>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Mode du calculateur">
+    <button type="button" role="tab" id="tab-boutique" aria-controls="panel-boutique" aria-selected="true" data-mode="boutique">Mode boutique</button>
+    <button type="button" role="tab" id="tab-vendeur" aria-controls="panel-vendeur" aria-selected="false" data-mode="vendeur">Mode vendeur</button>
+  </div>
+
+  <!-- ===================== BOUTIQUE ===================== -->
+  <section class="panel active" id="panel-boutique" role="tabpanel" aria-labelledby="tab-boutique">
+    <div class="grid two">
+      <div class="card">
+        <h2>En face à face</h2>
+        <p class="lead">Entre la cote constatée sur Vinted ou Leboncoin. Le prix conseillé vise une marge sur l’occasion de 60&nbsp;% <span class="tag-valider">à valider par Ben</span>, distincte de la marge brute moyenne de la boutique (environ 39&nbsp;%).</p>
+
+        <form id="form-boutique" class="fields" autocomplete="off">
+          <div class="row2 split-mobile">
+            <div class="field">
+              <label for="b-cat">Catégorie</label>
+              <select id="b-cat">
+                <option value="manga">Manga</option>
+                <option value="manhwa">Manhwa</option>
+                <option value="figurine">Figurine</option>
+                <option value="goodie">Goodie</option>
+                <option value="kpop">K-pop</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-titre">Titre ou série <span style="font-weight:400;color:var(--muted)">(facultatif)</span></label>
+              <input type="text" id="b-titre" placeholder="ex. One Piece, tomes 1 à 10">
+            </div>
+          </div>
+
+          <div class="field">
+            <span id="b-etat-label" style="display:block;font-weight:600;font-size:13.5px;margin-bottom:6px">État</span>
+            <div class="seg etat" role="radiogroup" aria-labelledby="b-etat-label">
+              <label><input type="radio" name="b-etat" value="neuf"> Neuf, jamais lu</label>
+              <label><input type="radio" name="b-etat" value="tresbon" checked> Très bon état</label>
+              <label><input type="radio" name="b-etat" value="bon"> Bon état</label>
+              <label><input type="radio" name="b-etat" value="abime"> Abîmé</label>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <label for="b-cote">Cote d’occasion constatée (€)</label>
+              <input type="number" id="b-cote" inputmode="decimal" min="0" step="0.01" placeholder="ex. 4,00">
+              <span class="hint">Prix observé sur Vinted ou Leboncoin, pour un article comparable.</span>
+            </div>
+            <div class="field">
+              <label for="b-cote-portee">Cette cote est</label>
+              <select id="b-cote-portee">
+                <option value="unite">au tome / à l’unité</option>
+                <option value="lot">pour tout le lot</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <label for="b-neuf">Prix neuf (€) <span style="font-weight:400;color:var(--muted)">(si connu)</span></label>
+              <input type="number" id="b-neuf" inputmode="decimal" min="0" step="0.01" placeholder="ex. 7,95">
+              <span class="hint">Sert à estimer la revente si tu n’as pas de cote, et à contrôler la cote saisie.</span>
+            </div>
+            <div class="field">
+              <label for="b-qty" id="b-qty-label">Nombre de tomes</label>
+              <input type="number" id="b-qty" inputmode="numeric" min="1" step="1" value="1">
+            </div>
+          </div>
+
+          <label class="check" id="b-complet-wrap">
+            <input type="checkbox" id="b-complet" checked>
+            <span>Série complète <span class="hint">Si tu estimes à partir du prix neuf, une série incomplète est minorée (réglage). Une cote déjà constatée pour ce lot n’est pas minorée, sauf option ci-dessous.</span></span>
+          </label>
+          <label class="check" id="b-minore-wrap">
+            <input type="checkbox" id="b-minore-cote">
+            <span>Appliquer aussi la minoration « série incomplète » à la cote saisie</span>
+          </label>
+
+          <div class="actions">
+            <button type="button" class="btn" id="b-ajouter">Ajouter au lot</button>
+            <button type="button" class="btn ghost" id="b-exemple">Remplir un exemple</button>
+            <button type="reset" class="btn ghost" id="b-reset">Effacer la ligne</button>
+          </div>
+        </form>
+
+        <div class="lot" id="b-lot" hidden>
+          <h3 style="font-family:FrT,serif;font-size:18px;margin:16px 0 0">Lot en cours</h3>
+          <div id="b-lot-list"></div>
+        </div>
+
+        <details class="settings" id="reglages">
+          <summary>Réglages du calcul <span class="tag-valider">à valider par Ben</span></summary>
+          <p class="tiny">Ces paramètres sont enregistrés dans ce navigateur (localStorage). Ils ne s’affichent pas en mode vendeur. Chaque valeur ci-dessous est une hypothèse, à valider avant un usage réel.</p>
+          <div class="set-grid" id="settings-fields"></div>
+          <div class="actions">
+            <button type="button" class="btn ghost" id="s-reset">Revenir aux valeurs par défaut</button>
+          </div>
+        </details>
+      </div>
+
+      <div class="result-card" id="b-result" aria-live="polite">
+        <h2>Prix conseillé</h2>
+        <p class="lead empty" id="b-empty">Saisis une cote ou un prix neuf pour afficher le rachat conseillé.</p>
+        <div id="b-result-body" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VENDEUR ===================== -->
+  <section class="panel" id="panel-vendeur" role="tabpanel" aria-labelledby="tab-vendeur" hidden>
+    <div class="grid two">
+      <div class="card">
+        <h2>Estime tes articles</h2>
+        <p class="lead">Choisis la catégorie, le titre, l’état et le nombre de tomes ou de pièces. Tu obtiens une fourchette, en virement ou en bon d’achat. Le prix définitif est fixé après vérification à réception.</p>
+
+        <form id="form-estime" class="fields" autocomplete="off">
+          <div class="field">
+            <label for="v-cat">Catégorie</label>
+            <select id="v-cat">
+              <option value="manga">Manga</option>
+              <option value="manhwa">Manhwa</option>
+              <option value="figurine">Figurine</option>
+              <option value="goodie">Goodie</option>
+              <option value="kpop">K-pop</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="v-titre">Titre ou série</label>
+            <input type="text" id="v-titre" placeholder="ex. Solo Leveling, tomes 1 à 8" required>
+          </div>
+          <div class="field">
+            <span id="v-etat-label" style="display:block;font-weight:600;font-size:13.5px;margin-bottom:6px">État</span>
+            <div class="seg etat" role="radiogroup" aria-labelledby="v-etat-label">
+              <label><input type="radio" name="v-etat" value="neuf"> Neuf, jamais lu</label>
+              <label><input type="radio" name="v-etat" value="tresbon" checked> Très bon état</label>
+              <label><input type="radio" name="v-etat" value="bon"> Bon état</label>
+              <label><input type="radio" name="v-etat" value="abime"> Abîmé</label>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="v-qty" id="v-qty-label">Nombre de tomes</label>
+              <input type="number" id="v-qty" inputmode="numeric" min="1" step="1" value="1">
+            </div>
+            <div class="field">
+              <label for="v-neuf">Prix neuf unitaire, si tu le connais (€)</label>
+              <input type="number" id="v-neuf" inputmode="decimal" min="0" step="0.01" placeholder="facultatif">
+              <span class="hint" id="v-neuf-hint"></span>
+            </div>
+          </div>
+          <label class="check" id="v-complet-wrap">
+            <input type="checkbox" id="v-complet" checked>
+            <span>Série complète</span>
+          </label>
+        </form>
+      </div>
+
+      <div class="result-card" id="v-result" aria-live="polite">
+        <h2>Ton estimation</h2>
+        <div id="v-result-body"></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <h2>Comment se passe un rachat à distance</h2>
+      <p class="lead">Aucun rachat réel n’est possible tant que la micro-entreprise n’est pas créée et que la déclaration de revendeur d’objets mobiliers n’a pas été déposée. Le déroulé ci-dessous décrit le fonctionnement prévu.</p>
+      <ol class="steps">
+        <li><strong>Estimation en ligne</strong> Tu obtiens une fourchette indicative, sous réserve de vérification à réception.</li>
+        <li><strong>Demande de rachat</strong> Tu envoies tes coordonnées, la liste des articles et des photos. L’adresse e-mail de la boutique est <span class="a-definir">à définir</span> : pour l’instant, copie le récapitulatif.</li>
+        <li><strong>Envoi du colis en point relais</strong> Après un accord de principe, tu expédies les articles. Qui paie les frais d’envoi : <span class="a-definir">à définir</span>. Délai de traitement à réception : <span class="a-definir">à définir</span>.</li>
+        <li><strong>Vérification</strong> L’état est contrôlé à l’ouverture du colis. Le prix définitif peut être confirmé ou une contre-proposition peut t’être faite.</li>
+        <li><strong>Si tu refuses le prix définitif</strong> Tes articles te sont renvoyés. Qui paie les frais de renvoi : <span class="a-definir">à définir</span>.</li>
+        <li><strong>Si tu acceptes</strong> Le paiement se fait <em>uniquement par virement</em> (jamais en espèces à distance), ou par émission d’un bon d’achat. Le bon d’achat et les Points Lune ne s’appliquent pas aux livres neufs (prix unique du livre).</li>
+        <li><strong>Registre des objets mobiliers</strong> Chaque rachat est inscrit au registre, avec tes nom, adresse et une pièce d’identité. Cette inscription est exigée pour l’achat d’objets mobiliers usagés par un professionnel.</li>
+      </ol>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <h2>Demande de rachat</h2>
+      <p class="lead">Remplis ce formulaire puis copie le récapitulatif. Il n’y a pas encore d’envoi automatique : l’e-mail boutique est <span class="a-definir">à définir</span>, et aucun e-mail n’a été inventé.</p>
+      <form id="form-demande" class="fields">
+        <div class="row2 split-mobile">
+          <div class="field">
+            <label for="d-nom">Nom et prénom</label>
+            <input type="text" id="d-nom" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="d-email">E-mail</label>
+            <input type="email" id="d-email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="row2 split-mobile">
+          <div class="field">
+            <label for="d-tel">Téléphone</label>
+            <input type="tel" id="d-tel" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="d-paiement">Je préfère</label>
+            <select id="d-paiement">
+              <option value="virement">Un virement (cash à distance)</option>
+              <option value="bon">Un bon d’achat majoré</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="d-adresse">Adresse postale</label>
+          <textarea id="d-adresse" autocomplete="street-address" required placeholder="Numéro, rue, code postal, ville"></textarea>
+        </div>
+        <div class="field">
+          <label for="d-liste">Liste des articles</label>
+          <textarea id="d-liste" placeholder="Titre, nombre de tomes ou de pièces, état, éventuellement le prix neuf"></textarea>
+          <span class="hint">Le détail de l’estimation ci-dessus est recopié automatiquement. Tu peux le compléter.</span>
+        </div>
+        <div class="field">
+          <label for="d-photos">Photos des articles</label>
+          <input type="file" id="d-photos" accept="image/*" multiple>
+          <div class="photos" id="d-previews"></div>
+          <span class="hint">Les photos restent sur ton téléphone : cette page ne les envoie nulle part. Joins-les ensuite à ton message. La façon d’envoyer les photos est <span class="a-definir">à définir</span>.</span>
+        </div>
+        <label class="check">
+          <input type="checkbox" id="d-identite" required>
+          <span>Je comprends qu’une pièce d’identité sera demandée pour l’inscription au registre des objets mobiliers, si le rachat est accepté.</span>
+        </label>
+        <div class="actions">
+          <button type="button" class="btn moon" id="d-copier">Copier le récapitulatif</button>
+          <button type="button" class="btn ghost" id="d-mailto" disabled>Préparer un e-mail — adresse à définir</button>
+        </div>
+        <pre class="recap-box" id="d-recap" hidden></pre>
+        <p class="hint" id="d-copy-msg" hidden></p>
+      </form>
+    </div>
+  </section>
+
+  <p class="footer">
+    <span class="word">Tsuki &amp; Dal</span> · Lunel-Viel (34400) · page de test, rien n’est publié ni envoyé depuis cet outil.<br>
+    Le bon d’achat et les Points Lune ne s’appliquent pas aux livres neufs (prix unique du livre).
+  </p>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* E-mail boutique : laisser vide tant que Ben n’a pas choisi d’adresse. Ne pas inventer d’e-mail. */
+  var EMAIL_BOUTIQUE = ""; /* à définir */
+
+  var STORAGE_KEY = "tsukidal-rachat-reglages-v1";
+
+  /* Toutes les valeurs par défaut sont des hypothèses, à valider par Ben. Sources : dossier Tsuki & Dal, novembre 2026. */
+  var DEFAULTS = {
+    margeCible: 0.60,
+    seuilAlerte: 0.39,
+    majorationBon: 0.30,
+    coeffsEtat: { neuf: 0.70, tresbon: 0.55, bon: 0.40, abime: 0.25 },
+    minorationIncomplet: 0.15,
+    bufferDistance: 0.10,
+    fraisPct: 0.015,
+    fraisFixes: 0.25,
+    prixNeufTypiqueManga: 7.50,
+    arrondi: 0.10
+  };
+
+  var ETAT_LABEL = {
+    neuf: "neuf, jamais lu",
+    tresbon: "très bon état",
+    bon: "bon état",
+    abime: "abîmé"
+  };
+  var CAT_LABEL = {
+    manga: "Manga", manhwa: "Manhwa", figurine: "Figurine", goodie: "Goodie", kpop: "K-pop"
+  };
+
+  var settings = loadSettings();
+  var lot = [];
+
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  function loadSettings() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return clone(DEFAULTS);
+      var p = JSON.parse(raw);
+      var s = clone(DEFAULTS);
+      if (typeof p.margeCible === "number") s.margeCible = p.margeCible;
+      if (typeof p.seuilAlerte === "number") s.seuilAlerte = p.seuilAlerte;
+      if (typeof p.majorationBon === "number") s.majorationBon = p.majorationBon;
+      if (typeof p.minorationIncomplet === "number") s.minorationIncomplet = p.minorationIncomplet;
+      if (typeof p.bufferDistance === "number") s.bufferDistance = p.bufferDistance;
+      if (typeof p.fraisPct === "number") s.fraisPct = p.fraisPct;
+      if (typeof p.fraisFixes === "number") s.fraisFixes = p.fraisFixes;
+      if (typeof p.prixNeufTypiqueManga === "number") s.prixNeufTypiqueManga = p.prixNeufTypiqueManga;
+      if (typeof p.arrondi === "number") s.arrondi = p.arrondi;
+      if (p.coeffsEtat) {
+        ["neuf", "tresbon", "bon", "abime"].forEach(function (k) {
+          if (typeof p.coeffsEtat[k] === "number") s.coeffsEtat[k] = p.coeffsEtat[k];
+        });
+      }
+      return s;
+    } catch (e) {
+      return clone(DEFAULTS);
+    }
+  }
+  function saveSettings() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(settings)); } catch (e) {}
+  }
+
+  function num(v) {
+    if (v == null || v === "") return null;
+    if (typeof v === "number") return isFinite(v) ? v : null;
+    var n = parseFloat(String(v).replace(",", ".").replace(/\s/g, ""));
+    return isFinite(n) ? n : null;
+  }
+  function arrondir(x, pas) {
+    if (!pas) return Math.round(x * 100) / 100;
+    return Math.round(x / pas) * pas;
+  }
+  function euro(x) {
+    if (x == null || !isFinite(x)) return "—";
+    return new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR" }).format(x);
+  }
+  function rangeVal(a, b) {
+    if (a === b) return euro(a);
+    return '<span>' + euro(a) + '</span><span class="a">à</span><span>' + euro(b) + "</span>";
+  }
+  function pct(x) {
+    return new Intl.NumberFormat("fr-FR", { style: "percent", maximumFractionDigits: 1 }).format(x);
+  }
+  function radioVal(name) {
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : null;
+  }
+  function isLivreCat(cat) { return cat === "manga" || cat === "manhwa"; }
+  function qtyLabel(cat) { return isLivreCat(cat) ? "Nombre de tomes" : "Quantité"; }
+
+  /* Cœur du calcul, partagé par les deux modes. */
+  function compute(item, opts) {
+    opts = opts || {};
+    var qty = Math.max(1, Math.round(num(item.qty) || 1));
+    var etat = item.etat || "tresbon";
+    var coeff = settings.coeffsEtat[etat];
+    var complet = item.complet !== false;
+    var cote = num(item.cote);
+    var neuf = num(item.prixNeuf);
+    var revente = null, source = "", notes = [];
+
+    if (cote != null && cote > 0) {
+      revente = item.cotePortee === "lot" ? cote : cote * qty;
+      source = "cote";
+      if (!complet && item.appliquerMinorationCote) {
+        revente *= (1 - settings.minorationIncomplet);
+        source = "cote-minoree";
+      }
+    } else if (neuf != null && neuf > 0) {
+      revente = neuf * coeff * qty;
+      source = "neuf";
+      if (!complet) revente *= (1 - settings.minorationIncomplet);
+    } else if (opts.autoriserTypique && isLivreCat(item.categorie)) {
+      revente = settings.prixNeufTypiqueManga * coeff * qty;
+      source = "typique";
+      if (!complet) revente *= (1 - settings.minorationIncomplet);
+      notes.push("typique");
+    } else {
+      return { ok: false, reason: "incomplet" };
+    }
+
+    var cashBrut = revente * (1 - settings.margeCible);
+    var cashLow = opts.distance ? cashBrut * (1 - settings.bufferDistance) : cashBrut;
+    var cashHigh = cashBrut;
+    var cash = arrondir(opts.distance ? cashHigh : cashBrut, settings.arrondi);
+    var cashL = arrondir(cashLow, settings.arrondi);
+    var cashH = arrondir(cashHigh, settings.arrondi);
+    if (cash < 0) cash = 0;
+    if (cashL < 0) cashL = 0;
+    if (cashH < 0) cashH = 0;
+    var bon = arrondir(cash * (1 + settings.majorationBon), settings.arrondi);
+    var bonL = arrondir(cashL * (1 + settings.majorationBon), settings.arrondi);
+    var bonH = arrondir(cashH * (1 + settings.majorationBon), settings.arrondi);
+
+    var frais = revente * settings.fraisPct + settings.fraisFixes;
+    var margeEuro = revente - cash;
+    var margePct = revente > 0 ? margeEuro / revente : 0;
+    var netteEuro = revente - frais - cash;
+    var nettePct = revente > 0 ? netteEuro / revente : 0;
+    var unitAchat = qty ? cash / qty : cash;
+
+    if (neuf != null && neuf > 0 && source === "cote") {
+      var estime = neuf * coeff * qty;
+      if (!complet && item.appliquerMinorationCote) estime *= (1 - settings.minorationIncomplet);
+      else if (!complet && source !== "cote") estime *= (1 - settings.minorationIncomplet);
+      var ecart = Math.abs(revente - estime) / Math.max(estime, 0.01);
+      if (ecart > 0.35) notes.push("ecart-cote");
+    }
+    if (etat === "abime") notes.push("abime");
+    if (cash <= 0) notes.push("zero");
+
+    return {
+      ok: true, qty: qty, etat: etat, categorie: item.categorie, titre: item.titre || "",
+      complet: complet, coeff: coeff, revente: revente, source: source,
+      cash: cash, cashL: cashL, cashH: cashH, bon: bon, bonL: bonL, bonH: bonH,
+      frais: frais, margeEuro: margeEuro, margePct: margePct,
+      netteEuro: netteEuro, nettePct: nettePct, unitAchat: unitAchat,
+      peutRegrouper: unitAchat <= 60, notes: notes, neuf: neuf, cote: cote
+    };
+  }
+
+  function sourceLabel(r) {
+    if (r.source === "cote") return "cote d’occasion constatée";
+    if (r.source === "cote-minoree") return "cote constatée, minorée (série incomplète)";
+    if (r.source === "neuf") return "estimation à partir du prix neuf et de l’état";
+    if (r.source === "typique") return "estimation à partir d’un prix neuf typique de " + euro(settings.prixNeufTypiqueManga) + " le tome (à valider par Ben)";
+    return r.source;
+  }
+
+  /* ---------- Réglages ---------- */
+  function renderSettings() {
+    var html = "";
+    function row(id, label, help, value, step, min, max, suffix) {
+      return '<div class="field"><label for="' + id + '">' + label + ' <span class="tag-valider">à valider par Ben</span></label>' +
+        '<div class="pct-row"><input type="number" id="' + id + '" value="' + value + '" step="' + step + '" min="' + min + '" max="' + max + '"><output>' + suffix + '</output></div>' +
+        '<span class="hint">' + help + '</span></div>';
+    }
+    html += row("s-marge", "Marge cible sur l’occasion",
+      "Hypothèse du dossier : 15&nbsp;% du chiffre d’affaires en occasion, à 60&nbsp;% de marge brute. Ce n’est pas la marge moyenne de toute la boutique (39&nbsp;%), qui mélange aussi le neuf, les figurines, le K-pop, etc. Le rachat cash vaut donc (1 − cette marge) × le prix de revente visé.",
+      (settings.margeCible * 100).toFixed(1), "0.5", "1", "90", "%");
+    html += row("s-seuil", "Seuil d’alerte (marge après frais)",
+      "Si la marge après frais Shopify Payments passe sous ce seuil, un avertissement s’affiche. 39&nbsp;% correspond à la marge brute moyenne retenue pour le prévisionnel.",
+      (settings.seuilAlerte * 100).toFixed(1), "0.5", "0", "90", "%");
+    html += row("s-bon", "Majoration du bon d’achat",
+      "Repère public cité dans le dossier : Tsundoku Marseille, 1&nbsp;€ en espèces ou 1,30&nbsp;€ en bon, soit +30&nbsp;%. Le bon ne s’utilise pas sur les livres neufs (prix unique du livre).",
+      (settings.majorationBon * 100).toFixed(1), "1", "0", "100", "%");
+    html += '<p class="tiny">Coefficients d’état : part du prix neuf retenue pour estimer le prix de revente, seulement si aucune cote n’est saisie. Ordres de grandeur calés sur un tome neuf typique à 7,50&nbsp;€ et un prix d’occasion souvent autour de 4 à 4,50&nbsp;€ (prix moyen Easy Cash &lt; 4,50&nbsp;€, baromètre juin 2025).</p>';
+    [
+      ["s-c-neuf", "neuf", "Neuf, jamais lu"],
+      ["s-c-tresbon", "tresbon", "Très bon état"],
+      ["s-c-bon", "bon", "Bon état"],
+      ["s-c-abime", "abime", "Abîmé"]
+    ].forEach(function (t) {
+      html += row(t[0], "Coefficient — " + t[2], "Pourcentage du prix neuf pour la revente visée, en l’absence de cote.",
+        (settings.coeffsEtat[t[1]] * 100).toFixed(1), "1", "1", "100", "%");
+    });
+    html += row("s-incomplet", "Minoration si série incomplète",
+      "Appliquée à l’estimation à partir du prix neuf (et à la cote seulement si la case correspondante est cochée). Hypothèse, pas une statistique relevée.",
+      (settings.minorationIncomplet * 100).toFixed(1), "1", "0", "50", "%");
+    html += row("s-buffer", "Marge de prudence (rachat à distance)",
+      "Abaisse le bas de la fourchette vendeur, pour tenir compte d’un état parfois moins bon qu’annoncé. Hypothèse.",
+      (settings.bufferDistance * 100).toFixed(1), "1", "0", "40", "%");
+    html += row("s-typique", "Prix neuf typique d’un tome manga ou manhwa (€)",
+      "Utilisé en mode vendeur seulement si le vendeur n’indique pas de prix neuf. Hypothèse (les prix neufs courants se situent souvent autour de 6,95 à 7,95&nbsp;€).",
+      settings.prixNeufTypiqueManga.toFixed(2), "0.05", "1", "30", "€");
+    html += row("s-arrondi", "Arrondi des prix proposés (€)",
+      "Les prix cash et bon d’achat sont arrondis à ce pas (0,10&nbsp;€ par défaut).",
+      settings.arrondi.toFixed(2), "0.05", "0.01", "1", "€");
+    html += '<div class="field"><label>Frais Shopify Payments</label><p class="hint">Valeurs du dossier, non modifiables ici : 1,5&nbsp;% + 0,25&nbsp;€ par transaction. Le total du lot suppose une seule vente (un seul 0,25&nbsp;€). Si les articles partent en plusieurs commandes, les frais fixes se cumulent.</p></div>';
+    document.getElementById("settings-fields").innerHTML = html;
+
+    function bindPct(id, apply) {
+      var el = document.getElementById(id);
+      function sync() {
+        var v = num(el.value);
+        if (v == null) return;
+        apply(v);
+        saveSettings();
+        el.parentNode.querySelector("output").textContent = (id === "s-typique" || id === "s-arrondi") ? euro(v).replace(/\s/g, "\u00a0") : (String(v).replace(".", ",")) + "\u00a0%";
+        refreshBoutique();
+        refreshVendeur();
+      }
+      el.addEventListener("input", sync);
+    }
+    bindPct("s-marge", function (v) { settings.margeCible = v / 100; });
+    bindPct("s-seuil", function (v) { settings.seuilAlerte = v / 100; });
+    bindPct("s-bon", function (v) { settings.majorationBon = v / 100; });
+    bindPct("s-c-neuf", function (v) { settings.coeffsEtat.neuf = v / 100; });
+    bindPct("s-c-tresbon", function (v) { settings.coeffsEtat.tresbon = v / 100; });
+    bindPct("s-c-bon", function (v) { settings.coeffsEtat.bon = v / 100; });
+    bindPct("s-c-abime", function (v) { settings.coeffsEtat.abime = v / 100; });
+    bindPct("s-incomplet", function (v) { settings.minorationIncomplet = v / 100; });
+    bindPct("s-buffer", function (v) { settings.bufferDistance = v / 100; });
+    bindPct("s-typique", function (v) { settings.prixNeufTypiqueManga = v; });
+    bindPct("s-arrondi", function (v) { settings.arrondi = v; });
+  }
+
+  /* ---------- Boutique ---------- */
+  function readBoutiqueItem() {
+    var cat = document.getElementById("b-cat").value;
+    return {
+      categorie: cat,
+      titre: document.getElementById("b-titre").value.trim(),
+      etat: radioVal("b-etat"),
+      cote: document.getElementById("b-cote").value,
+      cotePortee: document.getElementById("b-cote-portee").value,
+      prixNeuf: document.getElementById("b-neuf").value,
+      qty: document.getElementById("b-qty").value,
+      complet: document.getElementById("b-complet").checked,
+      appliquerMinorationCote: document.getElementById("b-minore-cote").checked
+    };
+  }
+
+  function lineLabel(item, r) {
+    var t = item.titre || CAT_LABEL[item.categorie];
+    return t + " · " + r.qty + (isLivreCat(item.categorie) ? " tome" + (r.qty > 1 ? "s" : "") : " pce" + (r.qty > 1 ? "s" : "")) + " · " + ETAT_LABEL[r.etat];
+  }
+
+  function totalsFrom(results) {
+    if (!results.length) return null;
+    var t = { revente: 0, cash: 0, bon: 0, margeEuro: 0, qty: 0, lines: results.length, peutRegrouper: true };
+    results.forEach(function (r) {
+      t.revente += r.revente;
+      t.cash += r.cash;
+      t.bon += r.bon;
+      t.margeEuro += r.margeEuro;
+      t.qty += r.qty;
+      if (!r.peutRegrouper) t.peutRegrouper = false;
+    });
+    t.frais = t.revente * settings.fraisPct + settings.fraisFixes;
+    t.margePct = t.revente > 0 ? t.margeEuro / t.revente : 0;
+    t.netteEuro = t.revente - t.frais - t.cash;
+    t.nettePct = t.revente > 0 ? t.netteEuro / t.revente : 0;
+    return t;
+  }
+
+  function renderResultHTML(t, options) {
+    options = options || {};
+    var html = "";
+    html += '<div class="prices">';
+    html += '<div class="price-box"><div class="lbl">Prix cash</div><div class="val">' + euro(t.cash) + '</div><div class="subv">à proposer en face à face</div></div>';
+    html += '<div class="price-box"><div class="lbl">Bon d’achat majoré</div><div class="val">' + euro(t.bon) + '</div><div class="subv">+ ' + pct(settings.majorationBon) + ' · hors livres neufs</div></div>';
+    html += "</div>";
+    html += '<ul class="kv">';
+    html += "<li><span class=\"k\">Prix de revente visé</span><span class=\"v\">" + euro(t.revente) + "</span></li>";
+    html += "<li><span class=\"k\">Marge brute (sur le cash)</span><span class=\"v\">" + euro(t.margeEuro) + " · " + pct(t.margePct) + "</span></li>";
+    html += "<li><span class=\"k\">Frais Shopify Payments (1,5&nbsp;% + 0,25&nbsp;€)</span><span class=\"v\">" + euro(t.frais) + "</span></li>";
+    html += "<li><span class=\"k\">Marge après frais de paiement</span><span class=\"v\">" + euro(t.netteEuro) + " · " + pct(t.nettePct) + "</span></li>";
+    html += "</ul>";
+    if (t.nettePct < 0) {
+      html += '<p class="alert">Après frais de paiement, cette offre est déficitaire. Baisse le prix de rachat ou vérifie la cote.</p>';
+    } else if (t.nettePct < settings.seuilAlerte) {
+      html += '<p class="warn">La marge après frais (' + pct(t.nettePct) + ") passe sous le seuil d’alerte de " + pct(settings.seuilAlerte) + " (marge moyenne boutique, à valider).</p>";
+    } else {
+      html += '<p class="okmsg">Marge après frais : ' + pct(t.nettePct) + ", au-dessus du seuil d’alerte de " + pct(settings.seuilAlerte) + ".</p>";
+    }
+    html += '<p class="warn">Le bon d’achat et les Points Lune ne s’appliquent pas aux livres neufs (prix unique du livre). Si le vendeur choisit le bon, la « marge » comptable dépend de ce qu’il achètera ensuite.</p>';
+    if (options.regrouper && (options.qtyTotal > 1 || options.multi)) {
+      if (t.peutRegrouper !== false && (options.allGroupable !== false)) {
+        html += '<p class="warn">Lot : les objets achetés 60&nbsp;€ ou moins pièce peuvent être regroupés en un seul lot dans le registre des objets mobiliers (arrêté du 29 décembre 1988). Vérifier le prix d’achat unitaire de chaque ligne.</p>';
+      } else {
+        html += '<p class="warn">Au moins un article du lot dépasse 60&nbsp;€ d’achat unitaire : il ne peut pas être regroupé avec les objets de faible valeur dans le registre (arrêté du 29 décembre 1988).</p>';
+      }
+    } else if (options.regrouper && options.unitOk && options.qtyTotal === 1) {
+      html += '<p class="warn">Si tu rachètes plusieurs objets à 60&nbsp;€ ou moins pièce, tu peux les regrouper en un lot dans le registre (arrêté du 29 décembre 1988).</p>';
+    }
+    return html;
+  }
+
+  function refreshBoutique() {
+    document.getElementById("b-qty-label").textContent = qtyLabel(document.getElementById("b-cat").value);
+    var cat = document.getElementById("b-cat").value;
+    document.getElementById("b-complet-wrap").style.display = isLivreCat(cat) ? "" : "none";
+    document.getElementById("b-minore-wrap").style.display = isLivreCat(cat) ? "" : "none";
+
+    var item = readBoutiqueItem();
+    var current = compute(item, { autoriserTypique: false });
+    var results = lot.map(function (l) { return l.result; });
+    var preview = current.ok ? current : null;
+
+    var body = document.getElementById("b-result-body");
+    var empty = document.getElementById("b-empty");
+
+    if (!results.length && !preview) {
+      body.hidden = true;
+      empty.hidden = false;
+      empty.textContent = "Saisis une cote ou un prix neuf pour afficher le rachat conseillé.";
+      renderLotList();
+      return;
+    }
+
+    empty.hidden = true;
+    body.hidden = false;
+    var html = "";
+
+    if (results.length) {
+      var tot = totalsFrom(results);
+      html += "<p class=\"lead\">Total du lot (" + results.length + " ligne" + (results.length > 1 ? "s" : "") + ")</p>";
+      html += renderResultHTML(tot, { regrouper: true, multi: results.length > 1, qtyTotal: tot.qty, allGroupable: tot.peutRegrouper });
+    }
+
+    if (preview) {
+      html += results.length ? "<p class=\"lead\" style=\"margin-top:18px\">Ligne en cours (pas encore ajoutée au lot)</p>" : "";
+      if (preview.notes.indexOf("zero") >= 0) {
+        html += '<p class="alert">Rachat non conseillé à ce niveau de cote ou d’état (prix arrondi à zéro).</p>';
+      }
+      html += renderResultHTML(preview, { regrouper: preview.qty > 1 || preview.peutRegrouper, qtyTotal: preview.qty, unitOk: preview.peutRegrouper, multi: false });
+      if (preview.notes.indexOf("abime") >= 0) {
+        html += '<p class="warn">Article abîmé : la revente peut être lente ou incertaine. Vérifie bien l’état avant de t’engager.</p>';
+      }
+      if (preview.notes.indexOf("ecart-cote") >= 0 && preview.neuf) {
+        var estime = preview.neuf * preview.coeff * preview.qty;
+        html += '<p class="warn">La cote saisie (' + euro(preview.revente) + ") s’écarte nettement de l’estimation selon l’état et le prix neuf (" + euro(estime) + "). Contrôle les annonces comparables.</p>";
+      }
+      html += '<details class="calc"><summary>Détail du calcul</summary><p>Revente visée selon : ' + sourceLabel(preview) + ". Coefficient d’état : " + pct(preview.coeff) + ". Marge cible : " + pct(settings.margeCible) + " → cash = revente × " + pct(1 - settings.margeCible) + ", arrondi à " + euro(settings.arrondi) + ". Bon = cash × " + (1 + settings.majorationBon).toFixed(2).replace(".", ",") + ". Frais estimés sur une seule transaction de revente.</p></details>";
+    }
+    body.innerHTML = html;
+    renderLotList();
+  }
+
+  function renderLotList() {
+    var box = document.getElementById("b-lot");
+    var list = document.getElementById("b-lot-list");
+    if (!lot.length) { box.hidden = true; list.innerHTML = ""; return; }
+    box.hidden = false;
+    list.innerHTML = lot.map(function (l, i) {
+      return '<div class="lot-item"><div><strong>' + escapeHtml(lineLabel(l.item, l.result)) + "</strong><br>" +
+        euro(l.result.cash) + " cash · " + euro(l.result.bon) + " en bon · revente " + euro(l.result.revente) +
+        (l.result.peutRegrouper ? "" : " · <em>unité &gt; 60&nbsp;€</em>") +
+        '</div><button type="button" data-rm="' + i + '">Retirer</button></div>';
+    }).join("");
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c];
+    });
+  }
+
+  /* ---------- Vendeur ---------- */
+  function readVendeurItem() {
+    return {
+      categorie: document.getElementById("v-cat").value,
+      titre: document.getElementById("v-titre").value.trim(),
+      etat: radioVal("v-etat"),
+      qty: document.getElementById("v-qty").value,
+      prixNeuf: document.getElementById("v-neuf").value,
+      complet: document.getElementById("v-complet").checked
+    };
+  }
+
+  function refreshVendeur() {
+    var cat = document.getElementById("v-cat").value;
+    document.getElementById("v-qty-label").textContent = qtyLabel(cat);
+    document.getElementById("v-complet-wrap").style.display = isLivreCat(cat) ? "" : "none";
+    var hint = document.getElementById("v-neuf-hint");
+    if (isLivreCat(cat)) {
+      hint.textContent = "Si tu ne le connais pas, l’estimation utilise un prix neuf typique de " + euro(settings.prixNeufTypiqueManga) + " le tome (hypothèse, à valider).";
+    } else {
+      hint.textContent = "Pour une figurine, un goodie ou un article K-pop, indique une valeur neuve ou connue : sinon aucune fourchette ne peut être calculée (trop variable).";
+    }
+
+    var item = readVendeurItem();
+    var r = compute(item, { autoriserTypique: true, distance: true });
+    var body = document.getElementById("v-result-body");
+    if (!r.ok) {
+      body.innerHTML = '<p class="empty">Indique le titre, l’état, le nombre de pièces et, pour une figurine, un goodie ou un article K-pop, une valeur neuve si tu la connais.</p>';
+      return;
+    }
+    var titre = item.titre ? escapeHtml(item.titre) : CAT_LABEL[item.categorie];
+    var html = "";
+    var meta = [];
+    if (!item.titre) meta.push(r.qty + (isLivreCat(item.categorie) ? " tome" + (r.qty > 1 ? "s" : "") : " article" + (r.qty > 1 ? "s" : "")));
+    meta.push(ETAT_LABEL[r.etat]);
+    if (!r.complet && isLivreCat(item.categorie)) meta.push("série incomplète");
+    html += "<p class=\"lead\">" + titre + " · " + meta.join(" · ") + "</p>";
+    html += '<div class="prices">';
+    var cashCls = (r.cashL !== r.cashH) ? 'val range' : 'val';
+    var bonCls = (r.bonL !== r.bonH) ? 'val range' : 'val';
+    html += '<div class="price-box"><div class="lbl">Virement</div><div class="' + cashCls + '">' + rangeVal(r.cashL, r.cashH) + '</div><div class="subv">fourchette indicative</div></div>';
+    html += '<div class="price-box"><div class="lbl">Bon d’achat majoré</div><div class="' + bonCls + '">' + rangeVal(r.bonL, r.bonH) + '</div><div class="subv">hors livres neufs</div></div>';
+    html += "</div>";
+    html += '<p class="warn"><strong>Estimation indicative, prix définitif après vérification à réception.</strong></p>';
+    if (r.notes.indexOf("typique") >= 0) {
+      html += '<p class="warn">Cette fourchette part d’un prix neuf typique de ' + euro(settings.prixNeufTypiqueManga) + " le tome (hypothèse, à valider). Indique le vrai prix neuf pour l’affiner.</p>";
+    }
+    if (r.notes.indexOf("abime") >= 0) {
+      html += '<p class="warn">Un article abîmé peut être refusé ou racheté à un prix plus bas après vérification.</p>';
+    }
+    if (r.cashH <= 0) {
+      html += '<p class="alert">À ce niveau d’état, un rachat n’est en général pas proposé. Tu peux quand même envoyer une demande : la décision se fait après photos et vérification.</p>';
+    }
+    html += '<p class="lead" style="margin-top:12px">Le bon d’achat et les Points Lune ne s’appliquent pas aux livres neufs (prix unique du livre). Le paiement à distance, s’il a lieu, se fait uniquement par virement.</p>';
+    body.innerHTML = html;
+
+    var liste = document.getElementById("d-liste");
+    if (liste && !liste.dataset.touched) {
+      liste.value = lineLabel(item, r) + (item.prixNeuf ? ", prix neuf " + euro(num(item.prixNeuf)) : "") +
+        " — estimation indicative : " + euro(r.cashL) + " à " + euro(r.cashH) + " en virement, " +
+        euro(r.bonL) + " à " + euro(r.bonH) + " en bon d’achat.";
+    }
+  }
+
+  function buildRecap() {
+    var item = readVendeurItem();
+    var r = compute(item, { autoriserTypique: true, distance: true });
+    var photos = document.getElementById("d-photos").files;
+    var noms = [];
+    for (var i = 0; i < photos.length; i++) noms.push(photos[i].name);
+    var lines = [];
+    lines.push("Demande de rachat — Tsuki & Dal (Lunel-Viel 34400)");
+    lines.push("Version de test : aucun rachat réel tant que la micro-entreprise n’est pas créée et que la déclaration de revendeur d’objets mobiliers n’est pas déposée.");
+    lines.push("");
+    lines.push("Nom : " + document.getElementById("d-nom").value.trim());
+    lines.push("E-mail : " + document.getElementById("d-email").value.trim());
+    lines.push("Téléphone : " + document.getElementById("d-tel").value.trim());
+    lines.push("Adresse : " + document.getElementById("d-adresse").value.trim().replace(/\n/g, ", "));
+    lines.push("Paiement souhaité : " + (document.getElementById("d-paiement").value === "bon" ? "bon d’achat majoré (hors livres neufs)" : "virement"));
+    lines.push("");
+    lines.push("Articles :");
+    lines.push(document.getElementById("d-liste").value.trim() || "(non renseigné)");
+    if (r.ok) {
+      lines.push("");
+      lines.push("Fourchette affichée (indicative, prix définitif après vérification) :");
+      lines.push("Virement : " + euro(r.cashL) + " à " + euro(r.cashH));
+      lines.push("Bon d’achat : " + euro(r.bonL) + " à " + euro(r.bonH));
+    }
+    lines.push("");
+    lines.push("Photos sélectionnées : " + (noms.length ? noms.join(", ") : "aucune — à joindre au message à part"));
+    lines.push("Envoi des photos : à définir.");
+    lines.push("Pièce d’identité pour le registre : " + (document.getElementById("d-identite").checked ? "comprise et acceptée si le rachat est conclu" : "non confirmée"));
+    lines.push("");
+    lines.push("Points encore à définir par la boutique : qui paie le port à l’envoi, le délai de traitement, les frais de renvoi en cas de refus, l’adresse e-mail de contact.");
+    return lines.join("\n");
+  }
+
+  /* ---------- Modes ---------- */
+  function setMode(mode, push) {
+    var boutique = mode !== "vendeur";
+    document.getElementById("panel-boutique").classList.toggle("active", boutique);
+    document.getElementById("panel-vendeur").classList.toggle("active", !boutique);
+    document.getElementById("panel-boutique").hidden = !boutique;
+    document.getElementById("panel-vendeur").hidden = boutique;
+    document.getElementById("tab-boutique").setAttribute("aria-selected", boutique ? "true" : "false");
+    document.getElementById("tab-vendeur").setAttribute("aria-selected", boutique ? "false" : "true");
+    var url = new URL(window.location.href);
+    url.searchParams.set("mode", boutique ? "boutique" : "vendeur");
+    if (push !== false) history.replaceState({}, "", url);
+    if (!boutique) refreshVendeur();
+    else refreshBoutique();
+  }
+
+  function fillExample() {
+    document.getElementById("b-cat").value = "manga";
+    document.getElementById("b-titre").value = "One Piece, tomes 1 à 10";
+    document.querySelector('input[name="b-etat"][value="tresbon"]').checked = true;
+    document.getElementById("b-cote").value = "4";
+    document.getElementById("b-cote-portee").value = "unite";
+    document.getElementById("b-neuf").value = "7.95";
+    document.getElementById("b-qty").value = "10";
+    document.getElementById("b-complet").checked = false;
+    document.getElementById("b-minore-cote").checked = false;
+    refreshBoutique();
+  }
+
+  /* ---------- Events ---------- */
+  document.querySelectorAll(".tabs button").forEach(function (btn) {
+    btn.addEventListener("click", function () { setMode(btn.getAttribute("data-mode")); });
+  });
+
+  ["b-cat", "b-titre", "b-cote", "b-cote-portee", "b-neuf", "b-qty", "b-complet", "b-minore-cote"].forEach(function (id) {
+    var el = document.getElementById(id);
+    el.addEventListener("input", refreshBoutique);
+    el.addEventListener("change", refreshBoutique);
+  });
+  document.querySelectorAll('input[name="b-etat"]').forEach(function (el) {
+    el.addEventListener("change", refreshBoutique);
+  });
+
+  document.getElementById("b-ajouter").addEventListener("click", function () {
+    var item = readBoutiqueItem();
+    var r = compute(item, { autoriserTypique: false });
+    if (!r.ok) {
+      document.getElementById("b-empty").hidden = false;
+      document.getElementById("b-empty").textContent = "Il manque une cote ou un prix neuf pour ajouter cette ligne.";
+      return;
+    }
+    lot.push({ item: item, result: r });
+    document.getElementById("b-titre").value = "";
+    document.getElementById("b-cote").value = "";
+    document.getElementById("b-neuf").value = "";
+    document.getElementById("b-qty").value = "1";
+    refreshBoutique();
+  });
+  document.getElementById("b-lot-list").addEventListener("click", function (e) {
+    var btn = e.target.closest("button[data-rm]");
+    if (!btn) return;
+    lot.splice(parseInt(btn.getAttribute("data-rm"), 10), 1);
+    refreshBoutique();
+  });
+  document.getElementById("b-exemple").addEventListener("click", fillExample);
+  document.getElementById("b-reset").addEventListener("click", function () {
+    setTimeout(refreshBoutique, 0);
+  });
+  document.getElementById("s-reset").addEventListener("click", function () {
+    settings = clone(DEFAULTS);
+    saveSettings();
+    renderSettings();
+    refreshBoutique();
+    refreshVendeur();
+  });
+
+  ["v-cat", "v-titre", "v-qty", "v-neuf", "v-complet"].forEach(function (id) {
+    document.getElementById(id).addEventListener("input", refreshVendeur);
+    document.getElementById(id).addEventListener("change", refreshVendeur);
+  });
+  document.querySelectorAll('input[name="v-etat"]').forEach(function (el) {
+    el.addEventListener("change", refreshVendeur);
+  });
+  document.getElementById("d-liste").addEventListener("input", function () {
+    this.dataset.touched = "1";
+  });
+
+  document.getElementById("d-photos").addEventListener("change", function () {
+    var box = document.getElementById("d-previews");
+    box.innerHTML = "";
+    var files = this.files;
+    for (var i = 0; i < files.length; i++) {
+      var img = document.createElement("img");
+      img.alt = files[i].name;
+      img.src = URL.createObjectURL(files[i]);
+      box.appendChild(img);
+    }
+  });
+
+  document.getElementById("d-copier").addEventListener("click", function () {
+    var recap = buildRecap();
+    var pre = document.getElementById("d-recap");
+    pre.hidden = false;
+    pre.style.display = "block";
+    pre.textContent = recap;
+    var msg = document.getElementById("d-copy-msg");
+    function ok(t) { msg.hidden = false; msg.textContent = t; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(recap).then(function () { ok("Récapitulatif copié dans le presse-papiers."); })
+        .catch(function () { ok("Copie automatique indisponible : sélectionne le texte ci-dessous."); });
+    } else {
+      ok("Sélectionne le texte ci-dessous et copie-le.");
+    }
+  });
+
+  function updateMailtoBtn() {
+    var btn = document.getElementById("d-mailto");
+    if (EMAIL_BOUTIQUE && EMAIL_BOUTIQUE.indexOf("@") !== -1) {
+      btn.disabled = false;
+      btn.textContent = "Préparer un e-mail";
+    } else {
+      btn.disabled = true;
+      btn.textContent = "Préparer un e-mail — adresse à définir";
+    }
+  }
+  document.getElementById("d-mailto").addEventListener("click", function () {
+    if (!EMAIL_BOUTIQUE) return;
+    var recap = buildRecap();
+    var url = "mailto:" + encodeURIComponent(EMAIL_BOUTIQUE) +
+      "?subject=" + encodeURIComponent("Demande de rachat — Tsuki & Dal") +
+      "&body=" + encodeURIComponent(recap);
+    window.location.href = url;
+  });
+
+  /* Init */
+  renderSettings();
+  updateMailtoBtn();
+  var start = new URLSearchParams(window.location.search).get("mode");
+  setMode(start === "vendeur" ? "vendeur" : "boutique", false);
+})();
+</script>
+</body>
+</html>
